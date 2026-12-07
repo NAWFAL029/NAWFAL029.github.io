@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nawfal Zahidi 80124 | Portfolio Project | Snazzy Crypto Wallet</title>
+  <meta name="description" content="Send, receive &amp; exchange 100+ cryptocurrencies with ease. Secure storage combined with insurance protection.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style type="text/tailwindcss">
+    @layer base {
+      body {
+        @apply bg-slate-800 text-white antialiased;
+        font-family: 'Outfit', sans-serif;
+      }
+
+      body h1, body h2,
+      section h2, section p {
+        font-family: 'Outfit', sans-serif;
+      }
+    }
+
+    @layer components {
+      .hero-section {
+        @apply relative flex min-h-[460px] w-full items-center justify-center overflow-hidden px-6 py-24 text-center md:min-h-[540px] md:py-32;
+      }
+
+      .hero-image {
+        @apply absolute inset-0 h-full w-full bg-cover bg-center bg-no-repeat;
+        background-image: url("assets/img/crypto-wallet-hero-image.jpg");
+      }
+
+      .hero-overlay {
+        @apply absolute inset-0 bg-slate-950/60;
+      }
+
+      .hero-inner {
+        @apply relative z-10 mx-auto max-w-4xl;
+      }
+
+      .hero-inner h1 {
+        @apply text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl;
+      }
+
+      .hero-inner h2 {
+        @apply mt-4 text-xl font-normal text-white sm:text-2xl md:text-3xl;
+      }
+
+      .mission-section {
+        @apply w-full bg-slate-700 px-6 py-16 md:px-12 md:py-20;
+      }
+
+      .mission-inner {
+        @apply mx-auto max-w-3xl text-center;
+      }
+
+      .mission-badge {
+        @apply mb-4 inline-block rounded-lg bg-slate-700 px-3 py-1.5 text-sm font-bold uppercase tracking-wider text-sky-300;
+      }
+
+      .mission-inner h2 {
+        @apply text-3xl font-normal tracking-tight text-white md:text-4xl lg:text-5xl;
+      }
+
+      .mission-inner p {
+        @apply mt-5 text-lg leading-relaxed text-white md:text-xl;
+      }
+
+      .split-section {
+        @apply w-full px-6 py-16 md:px-12 md:py-20;
+      }
+
+      .split-grid {
+        @apply mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16;
+      }
+
+      .split-content h2 {
+        @apply text-3xl font-normal tracking-tight text-white md:text-4xl lg:text-5xl;
+      }
+
+      .split-content p {
+        @apply mt-5 text-lg leading-relaxed text-white md:text-xl;
+      }
+
+      .split-media {
+        @apply w-full overflow-hidden rounded-xl;
+      }
+
+      .split-image {
+        @apply block h-auto w-full rounded-xl;
+      }
+
+      .video-wrapper {
+        @apply relative aspect-video w-full overflow-hidden rounded-xl bg-slate-900;
+      }
+
+      .video-wrapper iframe {
+        @apply h-full w-full;
+      }
+
+      .features-section {
+        @apply w-full bg-[#244363] px-6 py-16 md:px-12 md:py-20;
+      }
+
+      .features-heading {
+        @apply mx-auto mb-14 max-w-4xl text-center text-3xl font-normal tracking-tight text-white sm:text-4xl md:text-5xl;
+      }
+
+      .features-grid {
+        @apply mx-auto grid max-w-6xl grid-cols-1 gap-12 text-center md:grid-cols-3 md:gap-10;
+      }
+
+      .feature-card {
+        @apply flex flex-col items-center;
+      }
+
+      .feature-icon-wrap {
+        @apply mb-6 flex h-24 w-24 items-center justify-center text-[#c7daf0];
+      }
+
+      .feature-card h3 {
+        @apply text-2xl font-bold text-white;
+      }
+
+      .feature-card p {
+        @apply mt-3 max-w-xs text-base leading-relaxed text-slate-100 md:text-lg;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-section">
+    <div class="hero-image" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <h1>Snazzy Crypto Wallet</h1>
+      <h2>Send, receive &amp; exchange 100+ cryptocurrencies with ease.</h2>
+    </div>
+  </header>
+
+  <main>
+    <section class="mission-section">
+      <div class="mission-inner">
+        <span class="mission-badge">Our Mission</span>
+        <h2>Crypto with Confidence</h2>
+        <p>Snazzy provides investors, from beginners to experts, with a comprehensive crypto trading experience, on a powerful yet user-friendly platform.</p>
+        <p>Join thousands of others who have already discovered smarter investing in multiple types of digital assets.</p>
+      </div>
+    </section>
+
+    <section class="split-section bg-slate-800">
+      <div class="split-grid">
+        <div class="split-content">
+          <h2>Browser-based wallet</h2>
+          <p>Snazzy Wallet is a super-secure crypto wallet built directly into the browser. No extensions, no extra steps. That means less vulnerability to faked versions of an app, phishing, and theft.</p>
+          <p>Your crypto currency trades can easily be transferred to your Snazzy wallet at any time, for seamless usability of your digital assets.</p>
+        </div>
+        <div class="split-media">
+          <img class="split-image" src="assets/img/wallet.jpg" alt="Browser-based Snazzy Crypto Wallet interface" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section bg-slate-700">
+      <div class="split-grid">
+        <div class="split-media order-last lg:order-first">
+          <img class="split-image" src="assets/img/copy_trader.png" alt="Social trading platform leaderboard and copy trading view" loading="lazy" decoding="async">
+        </div>
+        <div class="split-content">
+          <h2>Social trading platform</h2>
+          <p>Invest better, together, with our fast-growing social platform. Benefit by sharing strategies with thousands of users around the world.</p>
+          <p>Let our social trading platform intoduce you to an online financial community which has already discovered smarter investing by automatically copying the leading traders in the market.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section bg-slate-800">
+      <div class="split-grid">
+        <div class="split-content">
+          <h2>Snazzy Academy</h2>
+          <p>At our online education centre you will find all the resources you need to learn how to be successful in crypto trading and investing.</p>
+          <p>What is cryptocurrency? How does it work? What is cryptocurrency mining? And why is increasingly cryptocurrency popular? All your questions answered.</p>
+        </div>
+        <div class="split-media video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/K8qYdD1sC7w?si=_Y2OHmF-Umg711j3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section" aria-labelledby="peace-of-mind-heading">
+      <h2 id="peace-of-mind-heading" class="features-heading">Trade with peace of mind</h2>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <svg class="h-20 w-20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+              <ellipse cx="32" cy="14" rx="18" ry="6"></ellipse>
+              <path d="M14 21.5c0 3.31 8.06 6 18 6s18-2.69 18-6v6.5c0 3.31-8.06 6-18 6s-18-2.69-18-6v-6.5z"></path>
+              <path d="M14 35.5c0 3.31 8.06 6 18 6s18-2.69 18-6V42c0 3.31-8.06 6-18 6s-18-2.69-18-6v-6.5z"></path>
+            </svg>
+          </div>
+          <h3>Secure Storage</h3>
+          <p>We store the vast majority of the digital assets in secure offline storage.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <svg class="h-24 w-24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64" fill="currentColor">
+              <circle cx="28" cy="18" r="9"></circle>
+              <path d="M10 49c0-8.84 8.06-15 18-15 4.2 0 8.06 1.1 11.1 3-1.35 2.05-2.1 4.48-2.1 7v5H10z"></path>
+              <path d="M45 27v-4a8 8 0 0 1 16 0v4h-4v-4a4 4 0 0 0-8 0v4h-4z"></path>
+              <rect x="40" y="27" width="26" height="22" rx="3"></rect>
+              <circle cx="53" cy="38" r="2.75" fill="#244363"></circle>
+            </svg>
+          </div>
+          <h3>Protected by Insurance</h3>
+          <p>All USD cash balances are covered up to a maximum of $250,000.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <svg class="h-20 w-20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+              <circle cx="32" cy="32" r="22" fill="currentColor"></circle>
+              <g fill="#244363">
+                <rect x="25" y="16" width="3.5" height="5" rx="1"></rect>
+                <rect x="32" y="16" width="3.5" height="5" rx="1"></rect>
+                <rect x="25" y="43" width="3.5" height="5" rx="1"></rect>
+                <rect x="32" y="43" width="3.5" height="5" rx="1"></rect>
+                <path d="M21 21h12.5c4.4 0 7.5 2.2 7.5 5.8 0 2.5-1.5 4.3-3.8 5 2.9.7 4.6 2.7 4.6 5.6 0 4-3.3 6.6-8.2 6.6H21V21zm5.5 9.2h6.3c2.1 0 3.4-1 3.4-2.6 0-1.6-1.3-2.6-3.4-2.6h-6.3v5.2zm0 9.8h6.9c2.3 0 3.7-1.1 3.7-2.8s-1.4-2.8-3.7-2.8h-6.9V40z"></path>
+              </g>
+            </svg>
+          </div>
+          <h3>Multi-currency</h3>
+          <p>We support a variety of the most popular digital currencies.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
